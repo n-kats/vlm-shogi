@@ -1,0 +1,17 @@
+[project]
+name = "vlm-shogi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11.2"
+dependencies = [
+    "cairosvg>=2.8.2",
+    "cshogi>=0.9.3",
+    "openai>=1.99.9",
+    "pydantic>=2.11.7",
+]
+
+[dependency-groups]
+dev = [
+    "ipython>=9.4.0",
+]
